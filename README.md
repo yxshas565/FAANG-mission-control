@@ -215,6 +215,12 @@ Open
 http://localhost:5173
 ```
 
+Deplyed version
+
+```
+https://yxshas565.github.io/FAANG-mission-control/
+```
+
 ---
 
 # 🌍 Future Improvements
